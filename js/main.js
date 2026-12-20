@@ -72,23 +72,30 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Календарь
+    // === КАЛЕНДАРЬ (Без проверки дат) ===
   const weekDays = document.querySelectorAll('.week-day');
   const selectedDateInput = document.getElementById('selectedDate');
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
   
-  weekDays.forEach(cell => {
-    const cellDate = new Date(cell.dataset.date);
-    const isToday = cellDate.getTime() === today.getTime();
-    const isPast = cellDate < today;
-    if (isToday) cell.classList.add('today');
-    if (isPast) { cell.classList.add('disabled'); return; }
-    cell.addEventListener('click', () => {
-      weekDays.forEach(x => x.classList.remove('selected'));
-      cell.classList.add('selected');
-      if (selectedDateInput) selectedDateInput.value = cell.dataset.date;
+  if (weekDays.length > 0 && selectedDateInput) {
+    weekDays.forEach(cell => {
+      const dateStr = cell.getAttribute('data-date');
+      if (!dateStr) return;
+
+      // Вешаем обработчик клика на ВСЕ ячейки без исключения
+      cell.addEventListener('click', function() {
+        // 1. Убираем выделение со всех остальных
+        weekDays.forEach(d => d.classList.remove('selected'));
+        
+        // 2. Выделяем текущую
+        this.classList.add('selected');
+        
+        // 3. Записываем значение в скрытый input
+        selectedDateInput.value = dateStr;
+        
+        console.log('Выбрана дата:', dateStr);
+      });
     });
-  });
+  }
 
   // Время
   const timeBtns = document.querySelectorAll('.time-btn');
