@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КУ РК ЦСЗН Лаганского района</title>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar__inner">
+    <div class="topbar__contacts">
+      <span>📞 +7(84733)9-15-29</span>
+      <span>✉ oszn-lagan@mail.ru</span>
+      <span>📍 г. Лагань, ул. Микрорайон, зд. 60</span>
+    </div>
+    <div class="topbar__actions">
+      <button id="a11yBtn" class="icon-btn" title="Версия для слабовидящих">👁</button>
+      <button id="themeToggle" class="icon-btn" title="Тёмная тема">🌙</button>
+      <button class="login-btn">Вход</button>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <img src="images/logo.png" alt="Герб" class="logo__img" width="48" height="48">
+      <span class="logo__text">КУ РК «Центр социальной защиты населения Лаганского района»</span>
+    </a>
+    <nav class="nav" id="navMenu">
+      <ul class="nav__list">
+        <li><a href="#hero">Главная</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#about">О центре</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+        <li><a href="#news">Новости</a></li>
+        <li><a href="#booking">Запись</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="overlay" id="overlay"></div>
+
+<main>
+  <section id="hero" class="hero fade-on-scroll">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1>Уважаемые жители Лаганского района!</h1>
+        <p>Центр социальной защиты населения оказывает меры поддержки гражданам в соответствии с действующим законодательством.</p>
+        <a href="#booking" class="btn">Записаться на приём</a>
+      </div>
+      <div class="hero__img">
+        <img src="images/hero.jpg" alt="Приём граждан" class="lazy" data-src="images/hero.jpg">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section section--blue fade-on-scroll">
+    <div class="container">
+      <h2 class="section__title">Популярные услуги</h2>
+      <div class="sights-grid">
+        <article class="card">
+          <div class="card__icon">👶</div>
+          <h3>Пособия на детей</h3>
+          <a href="#booking" class="btn btn--small">Подробнее</a>
+        </article>
+        <article class="card">
+          <div class="card__icon">🏠</div>
+          <h3>Субсидия на оплату ЖКУ</h3>
+          <a href="#booking" class="btn btn--small">Подробнее</a>
+        </article>
+        <article class="card">
+          <div class="card__icon">🤝</div>
+          <h3>Социальное обслуживание</h3>
+          <a href="#booking" class="btn btn--small">Подробнее</a>
+        </article>
+        <article class="card">
+          <div class="card__icon">🎖</div>
+          <h3>Ветеранам и инвалидам</h3>
+          <a href="#booking" class="btn btn--small">Подробнее</a>
+        </article>
+        <article class="card">
+          <div class="card__icon">💼</div>
+          <h3>Труженикам тыла</h3>
+          <a href="#booking" class="btn btn--small">Подробнее</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section fade-on-scroll">
+    <div class="container">
+      <h2 class="section__title">📋 О центре</h2>
+      <div class="about-panel">
+        <div class="leader">
+          <div class="leader__card">
+            <h3 class="block-head">Руководство</h3>
+            <ul class="leader__info">
+              <li><span class="ic">👤</span><div><span class="lbl">ФИО</span><span class="val">Убушаева Ирина Вячеславовна</span></div></li>
+              <li><span class="ic">⭐</span><div><span class="lbl">Должность</span><span class="val">директор</span></div></li>
+              <li><span class="ic">🕐</span><div><span class="lbl">Часы приёма</span><span class="chip">Вторник 14:00–17:00</span></div></li>
+              <li><span class="ic">⚖</span><div><span class="lbl">Арбитражные дела</span><span class="status">Не найдено ни одного дела</span></div></li>
+            </ul>
+          </div>
+          <figure class="leader__person">
+            <div class="avatar"><img src="images/director.png" alt="Убушаева И.В." class="lazy" data-src="images/director.png"></div>
+            <figcaption>Убушаева Ирина<br><small>Вячеславовна</small></figcaption>
+          </figure>
+        </div>
+        <div class="divider"></div>
+        <div class="structure">
+          <h3 class="block-head">Структура и отделы</h3>
+          <div class="structure__grid">
+            <div class="dept-card">
+              <span class="dept-card__ic">🏠</span>
+              <span class="dept-card__name">Отдел детских пособий</span>
+              <a class="dept-card__phone" href="tel:+78473391529">📞 +7(84733)9-15-29</a>
+            </div>
+            <div class="dept-card">
+              <span class="dept-card__ic">💼</span>
+              <span class="dept-card__name">Отдел субсидий и льгот</span>
+              <a class="dept-card__phone" href="tel:+78473392450">📞 +7(84733)9-24-50</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section section--blue fade-on-scroll">
+    <div class="container">
+      <h2 class="section__title">📞 Контакты и обратная связь</h2>
+      <div class="contacts-flex">
+        <div class="contacts-info">
+          <h3>Адрес и режим работы</h3>
+          <p>📍 г. Лагань, ул. Микрорайон, зд. 60</p>
+          <p>🕐 Пн–Пт: 09:00–18:00</p>
+          <p>🕐 Обед: 13:00–14:00</p>
+          <h3>Телефоны «горячей линии»</h3>
+          <p>☎ +7(84733)9-15-29 — общий</p>
+          <p>☎ +7(84733)9-24-50 — отдел субсидий</p>
+          <h3>Интернет-приёмная</h3>
+          <p>(ФЗ №59 «О порядке рассмотрения обращений граждан»)</p>
+        </div>
+        <div class="map" id="mapBlock">
+          <img src="images/map.jpg" alt="Карта проезда" class="lazy" data-src="images/map.jpg">
+          <div class="map-marker" id="mapMarker" style="top: 35%; left: 42%;">
+            <div class="marker-pin">📍</div>
+            <div class="marker-pulse"></div>
+            <div class="marker-tooltip">
+              <strong>КУ РК ЦСЗН г. Лагань</strong>
+              <p>ул. Микрорайон, зд. 60</p>
+              <a href="https://yandex.ru/maps/?text=%D0%B3.%D0%9B%D0%B0%D0%B3%D0%B0%D0%BD%D1%8C%2C%20%D1%83%D0%BB.%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%20%D0%B7%D0%B4.60" target="_blank">Открыть в Яндекс.Картах →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="section fade-on-scroll">
+    <div class="container">
+      <h2 class="section__title">📰 Новости и объявления</h2>
+      <div class="slider-container">
+        <div class="slider" id="slider">
+          <div class="slide active">
+            <img src="images/news1.jpg" alt="" class="lazy" data-src="images/news1.jpg">
+            <div class="slide-content">
+              <h3>15.06.2026 — График работы в праздничные дни</h3>
+              <p>Уважаемые посетители! Обращаем ваше внимание на изменение графика...</p>
+              <a href="#" class="btn btn--small">Читать далее</a>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="images/news2.jpg" alt="" class="lazy" data-src="images/news2.jpg">
+            <div class="slide-content">
+              <h3>10.06.2026 — Изменения в порядке выплаты пособий</h3>
+              <p>С 1 июля 2026 года вступают в силу изменения...</p>
+              <a href="#" class="btn btn--small">Читать далее</a>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="images/news3.jpg" alt="" class="lazy" data-src="images/news3.jpg">
+            <div class="slide-content">
+              <h3>05.06.2026 — Приём документов на субсидию ЖКУ</h3>
+              <p>Отдел субсидий ведёт приём заявлений...</p>
+              <a href="#" class="btn btn--small">Читать далее</a>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="images/news4.jpg" alt="" class="lazy" data-src="images/news4.jpg">
+            <div class="slide-content">
+              <h3>01.06.2026 — Социальное обслуживание на дому</h3>
+              <p>Расширен перечень услуг для пожилых...</p>
+              <a href="#" class="btn btn--small">Читать далее</a>
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn prev" id="prevBtn">❮</button>
+        <button class="slider-btn next" id="nextBtn">❯</button>
+        <div class="dots" id="dots"></div>
+      </div>
+      <div class="section__more"><a href="#news" class="btn">Все новости →</a></div>
+    </div>
+  </section>
+
+  <section id="booking" class="section section--blue fade-on-scroll">
+    <div class="container">
+      <h2 class="section__title">Запись на приём</h2>
+      <form id="contactForm" class="booking-form" novalidate>
+        <div class="step-card">
+          <div class="step-head"><span class="step-num">1</span><h3>Выберите дату</h3></div>
+          <div class="week-grid" id="weekGrid">
+            <!-- Даты генерируются или статичны, оставляем как есть -->
+            <div class="week-day" data-date="2026-11-23"><span class="wd-name">Пн</span><span class="wd-num">23</span></div>
+            <div class="week-day" data-date="2026-11-24"><span class="wd-name">Вт</span><span class="wd-num">24</span></div>
+            <div class="week-day" data-date="2026-11-25"><span class="wd-name">Ср</span><span class="wd-num">25</span></div>
+            <div class="week-day" data-date="2026-11-26"><span class="wd-name">Чт</span><span class="wd-num">26</span></div>
+            <div class="week-day" data-date="2026-11-27"><span class="wd-name">Пт</span><span class="wd-num">27</span></div>
+            <div class="week-day" data-date="2026-11-28"><span class="wd-name">Сб</span><span class="wd-num">28</span></div>
+            <div class="week-day" data-date="2026-11-29"><span class="wd-name">Вс</span><span class="wd-num">29</span></div>
+            <div class="week-day" data-date="2026-11-30"><span class="wd-name">Пн</span><span class="wd-num">30</span></div>
+            <div class="week-day" data-date="2026-12-01"><span class="wd-name">Вт</span><span class="wd-num">1</span></div>
+            <div class="week-day" data-date="2026-12-02"><span class="wd-name">Ср</span><span class="wd-num">2</span></div>
+            <div class="week-day" data-date="2026-12-03"><span class="wd-name">Чт</span><span class="wd-num">3</span></div>
+            <div class="week-day" data-date="2026-12-04"><span class="wd-name">Пт</span><span class="wd-num">4</span></div>
+            <div class="week-day" data-date="2026-12-05"><span class="wd-name">Сб</span><span class="wd-num">5</span></div>
+            <div class="week-day" data-date="2026-12-06"><span class="wd-name">Вс</span><span class="wd-num">6</span></div>
+          </div>
+          <input type="hidden" id="selectedDate">
+        </div>
+        <div class="step-card">
+          <div class="step-head"><span class="step-num">2</span><h3>Выберите время</h3></div>
+          <div class="time-grid">
+            <button type="button" class="time-btn" data-time="09:00">09:00</button>
+            <button type="button" class="time-btn" data-time="10:00">10:00</button>
+            <button type="button" class="time-btn" data-time="11:00">11:00</button>
+            <button type="button" class="time-btn" data-time="12:00">12:00</button>
+            <button type="button" class="time-btn" data-time="14:00">14:00</button>
+            <button type="button" class="time-btn" data-time="15:00">15:00</button>
+            <button type="button" class="time-btn" data-time="16:00">16:00</button>
+            <button type="button" class="time-btn" data-time="17:00">17:00</button>
+          </div>
+          <input type="hidden" id="selectedTime">
+        </div>
+        <div class="step-card">
+          <div class="step-head"><span class="step-num">3</span><h3>Ваши данные</h3></div>
+          <div class="form-group"><label class="form-label">ФИО</label><div class="input-wrap"><input type="text" id="name" placeholder="Иванов Иван Иванович" required></div><div class="error" id="nameError"></div></div>
+          <div class="form-group"><label class="form-label">Телефон</label><div class="input-wrap"><input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required></div><div class="error" id="phoneError"></div></div>
+          <div class="form-group"><label class="form-label">Email <small>(необязательно)</small></label><div class="input-wrap"><input type="email" id="email" placeholder="example@mail.ru"></div><div class="error" id="emailError"></div></div>
+        </div>
+        <div class="submit-wrap">
+          <button type="submit" id="submitBtn" class="submit-btn">Отправить заявку</button>
+          <div id="formStatus"></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top-line"></div>
+    <div class="footer__grid">
+      <div class="footer__col"><h4 class="footer__title">Организация</h4><p class="footer__org-name">КУ РК ЦСЗН г. Лагань</p><p class="footer__org-full">Казённое учреждение Республики Калмыкия</p><p class="footer__inn">ИНН: 0000000000</p></div>
+      <div class="footer__col"><h4 class="footer__title">Контакты</h4><ul class="footer__contacts"><li>📍 <a href="https://yandex.ru/maps/?text=%D0%B3.%D0%9B%D0%B0%D0%B3%D0%B0%D0%BD%D1%8C" target="_blank">ул. Микрорайон, д.60</a></li><li>📞 <a href="tel:+78473391529">+7(84733)9-15-29</a></li><li>✉ <a href="mailto:oszn-lagan@mail.ru">oszn-lagan@mail.ru</a></li></ul></div>
+      <div class="footer__col"><h4 class="footer__title">Режим работы</h4><ul class="footer__schedule"><li><span>Пн–Чт:</span><strong>8:30–17:30</strong></li><li><span>Пт:</span><strong>8:30–16:00</strong></li><li><span>Перерыв:</span><strong>12–13</strong></li><li><span>Выходной:</span><strong>Сб–Вс</strong></li></ul></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 КУ РК ЦСЗН г. Лагань.</span>
+      <span>Все права защищены.</span>
+      <button class="footer__to-top" id="toTopBtn">↑</button>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
